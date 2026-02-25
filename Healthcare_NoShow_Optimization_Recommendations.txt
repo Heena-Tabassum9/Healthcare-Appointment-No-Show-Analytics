@@ -1,0 +1,45 @@
+ 
+Healthcare Appointment No-Show Prediction
+Optimization Recommendations Report
+------------------------------------------------------------
+
+1. Reduce Waiting Time
+Longer waiting periods increase the probability of no-shows.
+Recommendations:
+- Limit scheduling gaps to less than 7 days where possible.
+- Introduce priority scheduling for high-risk patients.
+- Monitor average waiting time weekly.
+
+2. Strengthen SMS Reminder Strategy
+Patients without SMS reminders show higher no-show rates.
+Recommendations:
+- Send automated SMS reminders 24 hours before appointment.
+- Send a second reminder 2–3 hours before appointment.
+- Include rescheduling link in reminder message.
+
+3. High-Risk Patient Identification
+The predictive model identifies patients with high no-show probability.
+Recommendations:
+- Flag high-risk patients in the system.
+- Conduct confirmation calls for high-risk patients.
+- Apply controlled overbooking strategy for high-risk slots.
+
+4. Age-Based Engagement Strategy
+Younger age groups show higher no-show tendency.
+Recommendations:
+- Use digital reminders (SMS, email, WhatsApp).
+- Provide flexible appointment rescheduling options.
+
+5. Continuous Model Monitoring
+Waiting_days and SMS_received are key predictors.
+Recommendations:
+- Integrate predictive model into hospital scheduling system.
+- Monitor model accuracy quarterly.
+- Retrain model with updated data.
+
+------------------------------------------------------------
+Expected Business Impact:
+- Reduced operational revenue loss
+- Improved appointment adherence
+- Optimized scheduling efficiency
+- Better resource utilization
